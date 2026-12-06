@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brasa Burger</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+
+    <!-- Biblioteca de ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container header-content">
+            <h1 class="logo">Brasa Burger</h1>
+
+            <nav>
+                <a href="#inicio">Início</a>
+                <a href="#cardapio">Cardápio</a>
+            </nav>
+
+            <button id="btn-carrinho" class="btn-carrinho">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Carrinho (<span id="contador-carrinho">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Apresentação -->
+        <section id="inicio" class="banner">
+            <div class="container">
+                <h2>Bem-vindo à Brasa Burger!</h2>
+                <p>Hambúrgueres deliciosos preparados para você.</p>
+                <a href="#cardapio" class="btn-principal">Ver cardápio</a>
+            </div>
+        </section>
+
+        <!-- Cardápio -->
+        <section id="cardapio" class="container cardapio">
+            <h2>Nosso Cardápio</h2>
+
+            <div id="lista-produtos" class="lista-produtos">
+                <!-- Os produtos serão inseridos pelo JavaScript -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Fundo escuro do carrinho -->
+    <div id="overlay" class="overlay"></div>
+
+    <!-- Painel lateral do carrinho -->
+    <aside id="carrinho" class="carrinho">
+
+        <div class="carrinho-header">
+            <h2>Meu Carrinho</h2>
+            <button id="fechar-carrinho" class="btn-fechar">✕</button>
+        </div>
+
+        <div id="itens-carrinho" class="itens-carrinho">
+            <!-- Os itens serão inseridos pelo JavaScript -->
+        </div>
+
+        <div class="carrinho-footer">
+            <h3>Total: <span id="total-carrinho">R$ 0,00</span></h3>
+
+            <button id="finalizar-pedido" class="btn-finalizar">
+                Finalizar pedido
+            </button>
+        </div>
+
+    </aside>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Brasa Burger - Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Arquivos JavaScript -->
+    <script src="../scripts/products.js"></script>
+    <script src="../scripts/cart.js"></script>
+    <script src="../scripts/app.js"></script>
+
+</body>
+</html>
